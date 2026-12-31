@@ -1,0 +1,36 @@
+# gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+bin/
+.classpath
+.project
+*.launch
+
+# run dirs & logs
+run/
+logs/
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# selftest build output / local cache / third-party jars
+selftest/out/
+selftest/cfg-*/
+selftest/libs/
+
+# release jars are attached to GitHub Releases, not committed
+dist/
+
+# OS
+*.DS_Store
+Thumbs.db

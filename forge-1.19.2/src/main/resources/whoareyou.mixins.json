@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.cxd.whoareyou.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "whoareyou.refmap.json",
+  "mixins": [
+    "ServerLoginPacketListenerImplMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
