@@ -4,7 +4,7 @@ license="CC0-1.0"
 
 [[mods]]
 modId="whoareyou"
-version="1.1.0"
+version="1.2.0"
 displayName="WhoAreYou (NeoForge)"
 authors="Calyren (original WhoAmI); NeoForge port contributors"
 description='''On offline-mode servers, resolves the real Mojang UUID and skin textures for premium usernames, with a local cache. Based on WhoAmI by Calyren (CC0-1.0).'''

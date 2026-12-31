@@ -41,7 +41,7 @@ jobs:
           mkdir -p staging
           for jar in build/libs/*.jar; do
             base=$(basename "$jar")
-            cp "$jar" "staging/${{ matrix.name }}-${base#whoareyou-}"
+            cp "$jar" "staging/whoareyou-${{ matrix.name }}-${base#whoareyou-}"
           done
       - uses: actions/upload-artifact@v4
         with:
